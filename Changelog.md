@@ -10,6 +10,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
   - A subspatial key item, it's cool
 ### Changed
   - Completely changed how the subpocket is obtained and opened, read updated mod description for details
+  - A new versioning scheme is used
 ### Fixed
   - Now supports up to 16 777 215 item types (theoretical maximum)
 
