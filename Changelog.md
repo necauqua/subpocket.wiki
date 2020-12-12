@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
-## [1.12-2.0.0.0-git-399a744] 12020-12-11
+## [1.12-2.0.0.0] 12020-12-12
 ### Added
   - A subspatial key item, it's cool
 ### Changed
