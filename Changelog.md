@@ -1,3 +1,10 @@
+## [1.14-4.0.0.0] 12020-12-27
+### Changed
+  - Updated to work with 1.14 minecraft versions
+### Fixed
+  - Potential random crash at world loading related to configs
+  - Proper mod logo (the 1.13 one was not displayed by Forge anyway)
+
 ## [1.13-3.0.0.0] 12020-12-27
 ### Added
   - Now you can disable subspatial key item no-despawn behavior through config
