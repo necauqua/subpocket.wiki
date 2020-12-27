@@ -1,3 +1,14 @@
+## [1.13-3.0.0.0] 12020-12-27
+### Added
+  - Now you can disable subspatial key item no-despawn behavior through config
+### Changed
+  - Updated to the 1.13 Minecraft versions
+  - Utilizing the new minecraft command system
+  - Now the count argument in commands accepts legend suffixes
+  - The subspatial key item is even more weird (floats and doesn't rotate)
+### Fixed
+  - The configs are now properly synced with the new Forge config system
+
 ## [1.12-2.0.0.1] 12020-12-18
 ### Fixed
   - Broken localization for the blocked ender chest popup
