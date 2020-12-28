@@ -1,3 +1,8 @@
+## [1.15-5.0.0.0] 12020-12-28
+### Changed
+  - Updated to Minecraft 1.15.2
+  - The subspatial key now also does not trigger block left click event - meaning it can break things like the dragon egg
+
 ## [1.14-4.0.0.0] 12020-12-27
 ### Changed
   - Updated to work with 1.14 minecraft versions
