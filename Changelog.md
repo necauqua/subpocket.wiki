@@ -1,3 +1,9 @@
+## [1.15-5.0.0.1] 12020-12-29
+### Fixed
+  - Picking transparent items (like stained glass)
+  - Picking items that have tile entity rendering (chests and such)
+  - Picking just breaking when there is more than 32 item types (1.15 rendering regression)
+
 ## [1.15-5.0.0.0] 12020-12-28
 ### Changed
   - Updated to Minecraft 1.15.2
