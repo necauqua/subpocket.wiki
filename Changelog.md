@@ -5,9 +5,6 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
-## [1.16-6.0.0.0-git-4f9c96b] 12020-12-29
-### No changelog from last tag up to this commit
-
 ## [1.16-6.0.0.0] 12020-12-29
 ### Changed
   - Updated the mod to Minecraft 1.16.4
