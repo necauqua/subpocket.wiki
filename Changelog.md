@@ -1,3 +1,9 @@
+## [1.16-6.0.0.0] 12020-12-29
+### Changed
+  - Updated the mod to Minecraft 1.16.4
+### Fixed
+  - Harmless config-related crash when the server finishes shutting down
+
 ## [1.15-5.0.0.1] 12020-12-29
 ### Fixed
   - Picking transparent items (like stained glass)
