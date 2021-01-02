@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.16-6.0.0.1] 12021-01-02
+### Fixed
+  - Subpocket activation required that you break ender chest while NOT being in the End (and also due to other check being correct it was fast and didn't hurt you), instead of how it should be, it was a bug
+
 ## [1.16-6.0.0.0] 12020-12-29
 ### Changed
   - Updated the mod to Minecraft 1.16.4
