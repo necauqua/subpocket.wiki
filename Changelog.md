@@ -10,13 +10,16 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
   - Config updates might have had performance issues if in a running a big modpack
 
 ## [1.16-6.0.0.1] 12021-01-02
+### Fixed
+  - Subpocket activation required that you break ender chest while NOT being in the End (and also due to other check being correct it was fast and didn't hurt you), instead of how it should be, it was a bug
+
+## [1.16-6.0.0.0] 12020-12-29
 ### Changed
   - Updated the mod to Minecraft 1.16.4
 ### Fixed
   - Harmless config-related crash when the server finishes shutting down
-  - Subpocket activation required that you break ender chest while NOT being in the End (and also due to other check being correct it was fast and didn't hurt you), instead of how it should be, it was a bug
 
-## [1.15-5.0.0.1] 12020-12-29
+## [1.15-5.0.0.1] 12020-12-28
 ### Fixed
   - Picking transparent items (like stained glass)
   - Picking items that have tile entity rendering (chests and such)
