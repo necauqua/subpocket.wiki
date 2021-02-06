@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
-## [1.16-6.0.0.0-git-e2a22af] 12021-01-28
+## [1.16-6.0.0.2] 12021-02-05
 ### Added
   - A subspatial key item, it's cool
   - Now you can disable subspatial key item no-despawn behavior through config
@@ -34,6 +34,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical and
   - Picking just breaking when there is more than 32 item types (1.15 rendering regression)
   - Harmless config-related crash when the server finishes shutting down
   - Subpocket activation required that you break ender chest while NOT being in the End (and also due to other check being correct it was fast and didn't hurt you), instead of how it should be, it was a bug
+  - Config updates might have had performance issues if in a running a big modpack
 
 ## [1.0.2] 12017-08-28
 ### Changed
