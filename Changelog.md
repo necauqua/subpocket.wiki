@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.16-6.0.0.3] 12021-10-19
+### Changed
+  - The default value of subspatial_key_no_despawn now defaults to false (always should've been)
+### Fixed
+  - The subpocket command was registered incorrectly and might have been disappearing after resource reload because of that, fixed
+  - Added correct mod metadata for the Forge and Minecraft dependencies
+
 ## [1.16-6.0.0.2] 12021-02-06
 ### Fixed
   - Config updates might have had performance issues if in a running a big modpack
