@@ -5,6 +5,19 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.17-7.0.0.0] 12021-10-20
+### Added
+  - A few display options in the client config
+  - A little menu that shows when holding Tab to change most of above display options in-game
+### Changed
+  - The mod was updated to 1.17 versions of Minecraft
+  - `disable_pixel_picking` config was changed, see the 'added' section
+  - The pixel picking was rewritten to shaders, nothing should change but this works better
+  - The API was revisited a little - if anyone ever used it this would break your code!
+### Fixed
+  - If an item gets added while being dragged (by a command or something) the drag is no longer bugged.
+  - Due to a lot of rewrites and code improvements, some other potential minor issues might've been fixed
+
 ## [1.16-6.0.0.3] 12021-10-19
 ### Changed
   - The default value of subspatial_key_no_despawn now defaults to false (always should've been)
