@@ -5,6 +5,10 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.17-7.0.0.1] 12021-10-24
+### Fixed
+  - Fix the `/give` command creating a fake subspatial key item
+
 ## [1.17-7.0.0.0] 12021-10-20
 ### Added
   - A few display options in the client config
