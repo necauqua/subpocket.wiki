@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog], and this project uses [Forge versioni
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical and I want more people to know about it.
 
+## [1.18-8.0.1.0] 12021-12-14
+### Added
+  - Now subspatial key breaks blocks at the same speed even in creative! :D
+### Changed
+  - Rewrote cringe JS transformer to mixins which are more stable at this point
+### Fixed
+  - Items dropping when broken by the key on 1.18.1
+
 ## [1.18-8.0.0.0] 12021-11-30
 ### Changed
   - Updated the mod to 1.18 version of the game
