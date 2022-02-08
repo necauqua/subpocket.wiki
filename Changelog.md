@@ -4,12 +4,14 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## [Unreleased (f2d8199)] 12022-01-22
+## [Unreleased (571aa37)] 12022-02-08
 ### Added
   - Support for Public Gui Announcement
   - Profiling info for the subpocket screen rendering
+  - Prevent crashes when modded items do weird stuff in their rendering, add nice gui widget for detecting and reporting that
 ### Fixed
   - A rendering crash caused by some (unknown) modded item
+  - Crash when trying to pixel-pick a backpack from Sophisticated Backpacks (#4)
 
 ## [1.18-8.0.1.0] 12021-12-14
 ### Added
