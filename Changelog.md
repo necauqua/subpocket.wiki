@@ -4,7 +4,7 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## [Unreleased (571aa37)] 12022-02-08
+## [Unreleased (1686b6f)] 12023-01-11
 ### Added
   - Support for Public Gui Announcement
   - Profiling info for the subpocket screen rendering
@@ -12,6 +12,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical, an
 ### Fixed
   - A rendering crash caused by some (unknown) modded item
   - Crash when trying to pixel-pick a backpack from Sophisticated Backpacks (#4)
+  - Fix a minor issue with GUI registration potentially causing bugs when lots of mods are installed
 
 ## [1.18-8.0.1.0] 12021-12-14
 ### Added
