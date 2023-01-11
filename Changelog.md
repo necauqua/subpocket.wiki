@@ -4,7 +4,7 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## [Unreleased (1686b6f)] 12023-01-11
+## [Unreleased (b3b0a17)] 12023-01-11
 ### Added
   - Support for Public Gui Announcement
   - Profiling info for the subpocket screen rendering
