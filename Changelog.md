@@ -4,7 +4,7 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## [[[v1.19-9.0.0.0](https://github.com/necauqua/subpocket/tree/64bb0d5bd9df7807ff6fb6b442e230ba5842e09d)]] 12023-01-20
+## [[[v1.19-9.0.0.0](https://github.com/necauqua/subpocket/tree/b4e4a4864a2e5371cdb774f071965af57114cf15)]] 12023-01-20
 ### Changed
   - Updated the mod to the 1.19.3 minecraft version
 
