@@ -119,7 +119,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical, an
   - Now this can run on both 1.12 and 1.12.1
 ### Fixed
   - Fix ender chests being always blocked in creative
-  - Fix 'help', 'show' and 'get' subcommands requiring op to run. Closes #2
+  - Fix 'help', 'show' and 'get' subcommands requiring op to run ([#2](https://github.com/necauqua/subpocket/issues/2))
 
 ## [[[1.0.1](https://github.com/necauqua/subpocket/tree/64e9799ace1f255dd1fb10ab123b7fb6e0081116)]] 12017-08-26
 ### Changed
