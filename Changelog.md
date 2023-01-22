@@ -15,7 +15,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical, an
   - Prevent crashes when modded items do weird stuff in their rendering, add nice gui widget for detecting and reporting that
 ### Fixed
   - A rendering crash caused by some (unknown) modded item
-  - Crash when trying to pixel-pick a backpack from Sophisticated Backpacks (#4)
+  - Crash when trying to pixel-pick a backpack from Sophisticated Backpacks (https://github.com/necauqua/subpocket/issues/4)
   - Fix a minor issue with GUI registration potentially causing bugs when lots of mods are installed
 
 ## [[[v1.18-8.0.1.0](https://github.com/necauqua/subpocket/tree/v1.18-8.0.1.0)]] 12021-12-14
@@ -130,8 +130,5 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical, an
   - The first release
 
 [Forge versioning scheme]: https://mcforge.readthedocs.io/en/latest/conventions/versioning/ "Forge versioning scheme"
-[Semantic Versioning]: https://semver.org/spec/v2.0.0.html "Semantic Versioning"
 [Keep a Changelog]: https://keepachangelog.com/en/1.0.0/ "Keep a Changelog"
 [Holocene Calendar]: https://en.wikipedia.org/wiki/Holocene_calendar "Holocene Calendar"
-[maven naming conventions]: https://maven.apache.org/guides/mini/guide-naming-conventions.html "maven naming conventions"
-
