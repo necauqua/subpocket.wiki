@@ -4,7 +4,11 @@ The format is based on [Keep a Changelog], and this project uses the [Forge vers
 
 Dates in this file are in [Holocene Calendar] because it is amazing, logical, and I want more people to know about it.
 
-## Unreleased ([main](https://github.com/necauqua/subpocket/tree/636feb13dd84797765d4ff02e23d2e0c04638140))
+## Unreleased ([backport/1.19.2](https://github.com/necauqua/subpocket/tree/backport/1.19.2))
+### Fixed
+  - Both Minecraft and Forge decided that 1.19.3 is a new major version and changed a few APIs, causing the version of subpocket for 1.19.3 to crash on 1.19.2.. Releasing a separate fixed version
+
+## Unreleased ([main](https://github.com/necauqua/subpocket/tree/main))
 ### Changed
   - This version has the correct metadata indicating it only works with 1.19.3 and 1.19.4
 
