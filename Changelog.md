@@ -6,7 +6,7 @@ Dates in this file are in [Holocene Calendar] because it is amazing, logical, an
 
 ## Unreleased ([backport/1.19.2](https://github.com/necauqua/subpocket/tree/backport/1.19.2))
 ### Fixed
-  - Both Minecraft and Forge decided that 1.19.3 is a new major version and changed a few APIs, causing the version of subpocket for 1.19.3 to crash on 1.19.2.. Releasing a separate fixed version
+  - Both Minecraft and Forge decided that 1.19.3 is a new major version and changed a few APIs, causing the version of subpocket for 1.19.3 to crash on 1.19.2.. Releasing a separate fixed version. ([#6](https://github.com/necauqua/subpocket/issues/6))
 
 ## Unreleased ([main](https://github.com/necauqua/subpocket/tree/main))
 ### Changed
